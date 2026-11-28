@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Contact Sun Shine Medical Service — owner Muhammad Salman. Phone 03159541437, WhatsApp +92 315 9541437. Send an inquiry about medical equipment, repair or maintenance." />
+  <title>Contact Us | Sun Shine Medical Service</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Sun Shine Medical Service Home">
+        <img src="images/logo.jpeg" alt="Sun Shine Medical Service logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name">Sun Shine</span>
+          <span class="brand-sub">Medical Service</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="products.html" class="nav-link">Products &amp; Services</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:+923159541437" class="header-call btn btn-sm btn-outline">Call: 0315 9541437</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= CONTACT HERO ================= -->
+    <section class="page-hero contact-page-hero" style="background-image:url('images/hero-contact.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container page-hero-content reveal">
+        <span class="section-tag light">Contact Us</span>
+        <h1>Get in Touch With Sun Shine Medical Service</h1>
+        <p>We are ready to help with equipment inquiries, repairs and maintenance requests.</p>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT INFO + FORM ================= -->
+    <section class="section">
+      <div class="container contact-grid">
+
+        <!-- Contact details -->
+        <div class="contact-info reveal">
+          <span class="section-tag">Contact Details</span>
+          <h2 class="section-title">Talk to Us Directly</h2>
+          <p class="contact-lead">
+            For medical equipment sales, purchasing, repair or maintenance, contact us using
+            any of the options below.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon">🏢</span>
+              <div>
+                <span class="contact-label">Company</span>
+                <span class="contact-value">Sun Shine Medical Service</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-user"></i></span>
+              <div>
+                <span class="contact-label">Owner</span>
+                <span class="contact-value">Muhammad Salman</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+923159541437" class="contact-value">0315 9541437</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon"><i class="fa-brands fa-whatsapp"></i></span>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <a href="https://wa.me/923159541437" target="_blank" rel="noopener" class="contact-value">+92 315
+                  9541437</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact-buttons">
+            <a href="tel:+923159541437" class="btn btn-primary btn-lg"><i class="fa-solid fa-phone"></i> Call Now</a>
+            <a href="https://wa.me/923159541437" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg"><i class="fa-brands fa-whatsapp"></i>
+              WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrap reveal">
+          <h2 class="section-title">Send an Inquiry</h2>
+          <p class="form-note">
+            Fill in the form below and then contact us directly by phone or WhatsApp to complete
+            your inquiry. <strong>Note:</strong> this form does not send messages automatically —
+            it validates your details and prepares your inquiry.
+          </p>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="Your full name" />
+                <small class="error-msg" data-error-for="fullName"></small>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone number" />
+                <small class="error-msg" data-error-for="phone"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" />
+                <small class="error-msg" data-error-for="email"></small>
+              </div>
+              <div class="form-group">
+                <label for="organization">Hospital / Organization Name</label>
+                <input type="text" id="organization" name="organization" placeholder="Hospital or organization" />
+                <small class="error-msg" data-error-for="organization"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="interest">Select Product or Service <span class="req">*</span></label>
+              <select id="interest" name="interest">
+                <option value="">— Please select —</option>
+                <optgroup label="Diagnostic Machines">
+                  <option>Ultrasound Machine</option>
+                  <option>ECG Machine</option>
+                  <option>X-Ray Machine</option>
+                  <option>CT Scan Machine</option>
+                  <option>MRI Machine</option>
+                  <option>Portable Ultrasound Machine</option>
+                </optgroup>
+                <optgroup label="Patient Monitoring">
+                  <option>Patient Monitor</option>
+                  <option>Multiparameter Monitor</option>
+                  <option>Fetal Monitor</option>
+                  <option>Pulse Oximeter</option>
+                  <option>Blood Pressure Monitor</option>
+                </optgroup>
+                <optgroup label="Hospital Beds &amp; Furniture">
+                  <option>Electric Hospital Bed</option>
+                  <option>Manual Hospital Bed</option>
+                  <option>ICU Bed</option>
+                  <option>Orthopedic Bed</option>
+                  <option>Examination Bed</option>
+                  <option>Hospital Mattress</option>
+                  <option>Wheelchair</option>
+                  <option>Patient Stretcher</option>
+                  <option>Bedside Cabinet</option>
+                </optgroup>
+                <optgroup label="Operation Theatre Equipment">
+                  <option>Operation Theatre Table</option>
+                  <option>Surgical Light</option>
+                  <option>Anesthesia Machine</option>
+                  <option>Electrosurgical Unit</option>
+                  <option>Suction Machine</option>
+                </optgroup>
+                <optgroup label="ICU &amp; Emergency Equipment">
+                  <option>Ventilator</option>
+                  <option>Defibrillator</option>
+                  <option>Infusion Pump</option>
+                  <option>Syringe Pump</option>
+                  <option>Oxygen Concentrator</option>
+                  <option>Emergency Trolley</option>
+                </optgroup>
+                <optgroup label="Laboratory Equipment">
+                  <option>Microscope</option>
+                  <option>Centrifuge Machine</option>
+                  <option>Hematology Analyzer</option>
+                  <option>Biochemistry Analyzer</option>
+                  <option>Laboratory Accessories</option>
+                </optgroup>
+                <optgroup label="Medical Accessories">
+                  <option>Hospital Trolley</option>
+                  <option>Medical Stand</option>
+                  <option>Medical Instruments</option>
+                  <option>Examination Light</option>
+                  <option>Medical Furniture</option>
+                  <option>Patient Transfer Equipment</option>
+                </optgroup>
+                <optgroup label="Repair &amp; Maintenance">
+                  <option>Ultrasound Machine Repair</option>
+                  <option>ECG Machine Repair</option>
+                  <option>X-Ray Machine Repair</option>
+                  <option>Patient Monitor Repair</option>
+                  <option>Hospital Bed Repair</option>
+                  <option>Medical Equipment Maintenance</option>
+                </optgroup>
+                <option>Other Inquiry</option>
+              </select>
+              <small class="error-msg" data-error-for="interest"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Describe your requirement…"></textarea>
+              <small class="error-msg" data-error-for="message"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg form-submit">Submit Inquiry</button>
+
+            <div class="form-result" id="formResult" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= QUICK CTA ================= -->
+    <section class="cta-band">
+      <div class="container cta-inner reveal">
+        <h2>Prefer to Talk Right Away?</h2>
+        <p>Call or WhatsApp us directly — we respond to equipment and service inquiries.</p>
+        <div class="cta-actions">
+          <a href="tel:+923159541437" class="btn btn-light btn-lg">Call: 0315 9541437</a>
+          <a href="https://wa.me/923159541437" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">WhatsApp:
+            +92 315 9541437</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="brand brand-footer">
+          <img src="images/sunshine.png" alt="Sun Shine Medical Service logo" class="brand-logo" />
+          <span class="brand-text">
+            <span class="brand-name">Sun Shine</span>
+            <span class="brand-sub">Medical Service</span>
+          </span>
+        </a>
+        <p class="footer-about">Your trusted partner in medical &amp; hospital equipment — sales, purchasing, repair and
+          maintenance.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products &amp; Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="products.html#cat-repair">Equipment Repair</a></li>
+          <li><a href="products.html#cat-repair">Preventive Maintenance</a></li>
+          <li><a href="products.html">Medical Equipment Sales</a></li>
+          <li><a href="products.html#cat-accessories">Medical Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><strong>Owner:</strong> Muhammad Salman</li>
+          <li><strong>Company:</strong> Sun Shine Medical Service</li>
+          <li><strong>Phone:</strong> <a href="tel:+923159541437">0315 9541437</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/923159541437" target="_blank" rel="noopener">+92 315
+              9541437</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Sun Shine Medical Service. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <a href="https://wa.me/923159541437" target="_blank" rel="noopener" class="fab-whatsapp" aria-label="WhatsApp">
+
+    <svg viewBox="0 0 32 32" width="35" height="35" fill="white">
+      <path
+        d="M16 .5A15.5 15.5 0 0 0 2.6 23.8L.5 31.5l7.9-2.1A15.5 15.5 0 1 0 16 .5zm0 28.3a12.7 12.7 0 0 1-6.5-1.8l-.5-.3-4.7 1.2 1.2-4.6-.3-.5A12.7 12.7 0 1 1 16 28.8zm7-9.5c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.2-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.1-.8l.6-.7c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1.2-2.8c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3s1.3 3.4 1.5 3.6c.2.3 2.5 3.8 6 5.3 3.5 1.5 3.5 1 4.1.9.6-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z" />
+    </svg>
+  </a>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Medical equipment catalog — diagnostic machines, patient monitoring, hospital beds, operation theatre, ICU, laboratory, medical accessories and repair services." />
+    <title>Products &amp; Services | Sun Shine Medical Service</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+</head>
+
+
+<body>
+
+    <!-- ================= HEADER / NAVIGATION ================= -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="Sun Shine Medical Service Home">
+                <img src="images/logo.jpeg" alt="Sun Shine Medical Service logo" class="brand-logo" />
+                <span class="brand-text">
+                    <span class="brand-name">Sun Shine</span>
+                    <span class="brand-sub">Medical Service</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-list" id="navList">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="products.html" class="nav-link active">Products &amp; Services</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:+923159541437" class="header-call btn btn-sm btn-outline">Call: 0315 9541437</a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="navList">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= PRODUCTS HERO ================= -->
+   <section class="page-hero products-page-hero" style="background-image:url('images/hero-products.jpg');">
+            <div class="hero-overlay"></div>
+            <div class="container page-hero-content reveal">
+                <span class="section-tag light">Catalog</span>
+                <h1>Products &amp; Services</h1>
+                <p>Explore our complete range of medical equipment, hospital furniture, accessories and repair services.
+                </p>
+            </div>
+        </section>
+
+        <!-- ================= SEARCH & FILTERS ================= -->
+        <section class="catalog-controls">
+            <div class="container">
+                <div class="catalog-toolbar">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="search" id="productSearch" placeholder="Search products or services…"
+                            aria-label="Search products" />
+                    </div>
+                    <div class="filter-chips" role="group" aria-label="Category filters">
+                        <button class="chip active" data-filter="all">All</button>
+                        <button class="chip" data-filter="diagnostic">Diagnostic</button>
+                        <button class="chip" data-filter="monitoring">Monitoring</button>
+                        <button class="chip" data-filter="beds">Beds &amp; Furniture</button>
+                        <button class="chip" data-filter="ot">Operation Theatre</button>
+                        <button class="chip" data-filter="icu">ICU &amp; Emergency</button>
+                        <button class="chip" data-filter="lab">Laboratory</button>
+                        <button class="chip" data-filter="accessories">Accessories</button>
+                        <button class="chip" data-filter="repair">Repair &amp; Maintenance</button>
+                    </div>
+                </div>
+                <p class="results-count" id="resultsCount"></p>
+            </div>
+        </section>
+
+        <!-- ================= PRODUCT CATALOG ================= -->
+        <div class="container catalog">
+            <p class="no-results" id="noResults" hidden>No products match your search. Try a different keyword or
+                category.</p>
+
+            <!-- A. DIAGNOSTIC MACHINES -->
+            <section class="catalog-category" id="cat-diagnostic" data-category="diagnostic">
+                <h2 class="category-title"><span class="cat-letter">A</span> Diagnostic Machines</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="ultrasound machine" data-cat="diagnostic">
+                        <div class="product-img"><img src="images/ultrasound.jpg" alt="Ultrasound machine"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Ultrasound Machines</h3>
+                            <p>Diagnostic ultrasound systems used in hospitals, clinics and imaging centres.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Ultrasound%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="ecg machine electrocardiogram" data-cat="diagnostic">
+                        <div class="product-img"><img src="images/ecg.jpg" alt="ECG machine" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>ECG Machines</h3>
+                            <p>Electrocardiogram machines for cardiac assessment and routine diagnostics.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20ECG%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="xray x-ray machine radiography" data-cat="diagnostic">
+                        <div class="product-img"><img src="images/xray.jpg" alt="X-Ray machine" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>X-Ray Machines</h3>
+                            <p>Radiography systems for general diagnostic imaging in hospitals and clinics.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20X-Ray%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="ct scan computed tomography" data-cat="diagnostic">
+                        <div class="product-img"><img src="images/ct-scan.jpg" alt="CT Scan machine" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>CT Scan Machines</h3>
+                            <p>Computed tomography systems for advanced cross-sectional imaging.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20CT%20Scan%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="mri magnetic resonance imaging" data-cat="diagnostic">
+                        <div class="product-img"><img src="images/mri.jpg" alt="MRI machine" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>MRI Machines</h3>
+                            <p>Magnetic resonance imaging systems for detailed diagnostic imaging.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20MRI%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="portable ultrasound machine handheld"
+                        data-cat="diagnostic">
+                        <div class="product-img"><img src="images/portable-ultrasound.jpg"
+                                alt="Portable ultrasound machine" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Portable Ultrasound Machines</h3>
+                            <p>Compact ultrasound devices for bedside and point-of-care imaging.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Portable%20Ultrasound%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- B. PATIENT MONITORING -->
+            <section class="catalog-category" id="cat-monitoring" data-category="monitoring">
+                <h2 class="category-title"><span class="cat-letter">B</span> Patient Monitoring</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="patient monitor vital signs" data-cat="monitoring">
+                        <div class="product-img"><img src="images/patient-monitor.jpg" alt="Patient monitor"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Patient Monitors</h3>
+                            <p>Bedside monitors for continuous patient vital sign monitoring.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Patient%20Monitor"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="multiparameter monitor" data-cat="monitoring">
+                        <div class="product-img"><img src="images/multiparameter-monitor.jpg"
+                                alt="Multiparameter monitor" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Multiparameter Monitors</h3>
+                            <p>Multi-parameter monitoring for ICU, OT and high-dependency units.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Multiparameter%20Monitor"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="fetal monitor pregnancy" data-cat="monitoring">
+                        <div class="product-img"><img src="images/fetal-monitor.jpg" alt="Fetal monitor"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Fetal Monitors</h3>
+                            <p>Fetal monitoring devices for maternity and obstetrics departments.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Fetal%20Monitor"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="pulse oximeter spo2" data-cat="monitoring">
+                        <div class="product-img"><img src="images/pulse-oximeter.jpg" alt="Pulse oximeter"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Pulse Oximeters</h3>
+                            <p>Oxygen saturation monitoring for wards, clinics and emergency use.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Pulse%20Oximeter"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="blood pressure monitor bp" data-cat="monitoring">
+                        <div class="product-img"><img src="images/bp-monitor.jpg" alt="Blood pressure monitor"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Blood Pressure Monitors</h3>
+                            <p>Digital and clinical blood pressure monitoring devices.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Blood%20Pressure%20Monitor"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- C. HOSPITAL BEDS AND FURNITURE -->
+            <section class="catalog-category" id="cat-beds" data-category="beds">
+                <h2 class="category-title"><span class="cat-letter">C</span> Hospital Beds &amp; Furniture</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="electric hospital bed" data-cat="beds">
+                        <div class="product-img"><img src="images/electric-bed.jpg" alt="Electric hospital bed"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Electric Hospital Beds</h3>
+                            <p>Motorized hospital beds with adjustable positioning for patient comfort.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Electric%20Hospital%20Bed"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="manual hospital bed" data-cat="beds">
+                        <div class="product-img"><img src="images/manual-bed.jpg" alt="Manual hospital bed"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Manual Hospital Beds</h3>
+                            <p>Durable manual hospital beds for general wards and clinics.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Manual%20Hospital%20Bed"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="icu bed intensive care" data-cat="beds">
+                        <div class="product-img"><img src="images/icu-bed.jpg" alt="ICU bed" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>ICU Beds</h3>
+                            <p>Critical care beds designed for intensive care and high-dependency units.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20ICU%20Bed" target="_blank"
+                                    rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="orthopedic bed traction" data-cat="beds">
+                        <div class="product-img"><img src="images/orthopedic-bed.jpg" alt="Orthopedic bed"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Orthopedic Beds</h3>
+                            <p>Specialized beds for orthopedic care and patient positioning.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Orthopedic%20Bed"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="examination bed" data-cat="beds">
+                        <div class="product-img"><img src="images/examination-bed.jpg" alt="Examination bed"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Examination Beds</h3>
+                            <p>Examination couches and beds for clinics and consulting rooms.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Examination%20Bed"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="hospital mattress" data-cat="beds">
+                        <div class="product-img"><img src="images/mattress.jpg" alt="Hospital mattress"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Hospital Mattresses</h3>
+                            <p>Comfortable, durable mattresses for hospital and care beds.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Hospital%20Mattress"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="wheelchair mobility" data-cat="beds">
+                        <div class="product-img"><img src="images/wheelchair.jpg" alt="Wheelchair" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>Wheelchairs</h3>
+                            <p>Manual and folding wheelchairs for patient mobility and transport.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Wheelchair" target="_blank"
+                                    rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="patient stretcher trolley" data-cat="beds">
+                        <div class="product-img"><img src="images/stretcher.jpg" alt="Patient stretcher"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Patient Stretchers</h3>
+                            <p>Stretchers for safe patient transfer within healthcare facilities.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Patient%20Stretcher"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="bedside cabinet locker" data-cat="beds">
+                        <div class="product-img"><img src="images/bedside-cabinet.jpg" alt="Bedside cabinet"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Bedside Cabinets</h3>
+                            <p>Practical bedside storage cabinets for patient wards.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Bedside%20Cabinet"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- D. OPERATION THEATRE EQUIPMENT -->
+            <section class="catalog-category" id="cat-ot" data-category="ot">
+                <h2 class="category-title"><span class="cat-letter">D</span> Operation Theatre Equipment</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="operation theatre table ot" data-cat="ot">
+                        <div class="product-img"><img src="images/ot-table.jpg" alt="Operation theatre table"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Operation Theatre Tables</h3>
+                            <p>Surgical tables designed for positioning during operative procedures.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Operation%20Theatre%20Table"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="surgical light ot light" data-cat="ot">
+                        <div class="product-img"><img src="images/surgical-light.jpg" alt="Surgical light"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Surgical Lights</h3>
+                            <p>Operating lights for clear illumination during surgical procedures.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Surgical%20Light"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="anesthesia machine" data-cat="ot">
+                        <div class="product-img"><img src="images/anesthesia.jpg" alt="Anesthesia machine"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Anesthesia Machines</h3>
+                            <p>Anesthesia delivery systems for operation theatre use.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Anesthesia%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="electrosurgical unit diathermy" data-cat="ot">
+                        <div class="product-img"><img src="images/electrosurgical.jpg" alt="Electrosurgical unit"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Electrosurgical Units</h3>
+                            <p>Diathermy and electrosurgical systems for surgical procedures.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Electrosurgical%20Unit"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="suction machine aspirator" data-cat="ot">
+                        <div class="product-img"><img src="images/suction.jpg" alt="Suction machine" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>Suction Machines</h3>
+                            <p>Medical suction devices for operation theatre and ward use.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Suction%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- E. ICU AND EMERGENCY EQUIPMENT -->
+            <section class="catalog-category" id="cat-icu" data-category="icu">
+                <h2 class="category-title"><span class="cat-letter">E</span> ICU &amp; Emergency Equipment</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="ventilator breathing" data-cat="icu">
+                        <div class="product-img"><img src="images/ventilator.jpg" alt="Ventilator" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>Ventilators</h3>
+                            <p>Critical care ventilators for ICU and emergency respiratory support.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Ventilator" target="_blank"
+                                    rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="defibrillator aed" data-cat="icu">
+                        <div class="product-img"><img src="images/defibrillator.jpg" alt="Defibrillator"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Defibrillators</h3>
+                            <p>Defibrillation devices for cardiac emergency response.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Defibrillator"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="infusion pump iv" data-cat="icu">
+                        <div class="product-img"><img src="images/infusion-pump.jpg" alt="Infusion pump"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Infusion Pumps</h3>
+                            <p>Controlled infusion delivery for wards, ICU and OT settings.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Infusion%20Pump"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="syringe pump" data-cat="icu">
+                        <div class="product-img"><img src="images/syringe-pump.jpg" alt="Syringe pump" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>Syringe Pumps</h3>
+                            <p>Precise syringe-based medication delivery for critical care.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Syringe%20Pump"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="oxygen concentrator" data-cat="icu">
+                        <div class="product-img"><img src="images/oxygen-concentrator.jpg" alt="Oxygen concentrator"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Oxygen Concentrators</h3>
+                            <p>Oxygen concentration devices for respiratory support and wards.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Oxygen%20Concentrator"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="emergency trolley crash cart" data-cat="icu">
+                        <div class="product-img"><img src="images/emergency-trolley.jpg" alt="Emergency trolley"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Emergency Trolleys</h3>
+                            <p>Crash carts and emergency trolleys for organized emergency response.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Emergency%20Trolley"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- F. LABORATORY EQUIPMENT -->
+            <section class="catalog-category" id="cat-lab" data-category="lab">
+                <h2 class="category-title"><span class="cat-letter">F</span> Laboratory Equipment</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="microscope lab" data-cat="lab">
+                        <div class="product-img"><img src="images/microscope.jpg" alt="Microscope" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>Microscopes</h3>
+                            <p>Laboratory microscopes for diagnostics, pathology and education.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Microscope" target="_blank"
+                                    rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="centrifuge machine lab" data-cat="lab">
+                        <div class="product-img"><img src="images/centrifuge.jpg" alt="Centrifuge machine"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Centrifuge Machines</h3>
+                            <p>Laboratory centrifuges for sample separation and preparation.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Centrifuge%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="hematology analyzer blood" data-cat="lab">
+                        <div class="product-img"><img src="images/hematology-analyzer.jpg" alt="Hematology analyzer"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Hematology Analyzers</h3>
+                            <p>Blood analysis systems for hematology laboratories.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Hematology%20Analyzer"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="biochemistry analyzer chemistry" data-cat="lab">
+                        <div class="product-img"><img src="images/biochemistry-analyzer.jpg" alt="Biochemistry analyzer"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Biochemistry Analyzers</h3>
+                            <p>Clinical chemistry analyzers for laboratory testing.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Biochemistry%20Analyzer"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="laboratory accessories" data-cat="lab">
+                        <div class="product-img"><img src="images/lab-accessories.jpg" alt="Laboratory accessories"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Laboratory Accessories</h3>
+                            <p>Supporting accessories and consumables for laboratory setups.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Laboratory%20Accessories"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- G. MEDICAL ACCESSORIES -->
+            <section class="catalog-category" id="cat-accessories" data-category="accessories">
+                <h2 class="category-title"><span class="cat-letter">G</span> Medical Accessories</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="hospital trolley" data-cat="accessories">
+                        <div class="product-img"><img src="images/hospital-trolley.jpg" alt="Hospital trolley"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Hospital Trolleys</h3>
+                            <p>Utility, dressing and medication trolleys for hospital departments.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Hospital%20Trolley"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="medical stand iv pole" data-cat="accessories">
+                        <div class="product-img"><img src="images/medical-stand.jpg" alt="Medical stand"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Medical Stands</h3>
+                            <p>IV stands and medical support stands for wards and clinics.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Medical%20Stand"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="medical instruments surgical" data-cat="accessories">
+                        <div class="product-img"><img src="images/medical-instruments.jpg" alt="Medical instruments"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Medical Instruments</h3>
+                            <p>Surgical and clinical instruments for healthcare facilities.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Medical%20Instruments"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="examination light" data-cat="accessories">
+                        <div class="product-img"><img src="images/examination-light.jpg" alt="Examination light"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Examination Lights</h3>
+                            <p>Examination and diagnostic lighting for clinics and wards.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Examination%20Light"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="medical furniture" data-cat="accessories">
+                        <div class="product-img"><img src="images/medical-furniture.jpg" alt="Medical furniture"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Medical Furniture</h3>
+                            <p>Chairs, cabinets and furniture designed for healthcare environments.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Medical%20Furniture"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="patient transfer equipment" data-cat="accessories">
+                        <div class="product-img"><img src="images/patient-transfer.jpg" alt="Patient transfer equipment"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Patient Transfer Equipment</h3>
+                            <p>Equipment for safe and comfortable patient transfer.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Inquiry</a>
+                                <a href="https://wa.me/923159541437?text=Inquiry%20about%20Patient%20Transfer%20Equipment"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- H. REPAIR AND MAINTENANCE SERVICES -->
+            <section class="catalog-category" id="cat-repair" data-category="repair">
+                <h2 class="category-title"><span class="cat-letter">H</span> Repair &amp; Maintenance Services</h2>
+                <div class="product-grid">
+
+                    <article class="product-card" data-name="ultrasound machine repair service" data-cat="repair">
+                        <div class="product-img"><img src="images/ultrasound.jpg" alt="Ultrasound machine repair"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Ultrasound Machine Repair</h3>
+                            <p>Repair and service support for diagnostic ultrasound systems.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Request Service</a>
+                                <a href="https://wa.me/923159541437?text=Repair%20request%20for%20Ultrasound%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="ecg machine repair service" data-cat="repair">
+                        <div class="product-img"><img src="images/ecg.jpg" alt="ECG machine repair" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>ECG Machine Repair</h3>
+                            <p>Repair support for electrocardiogram machines.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Request Service</a>
+                                <a href="https://wa.me/923159541437?text=Repair%20request%20for%20ECG%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="xray machine repair service" data-cat="repair">
+                        <div class="product-img"><img src="images/xray.jpg" alt="X-Ray machine repair" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <h3>X-Ray Machine Repair</h3>
+                            <p>Service support for radiography and X-Ray systems.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Request Service</a>
+                                <a href="https://wa.me/923159541437?text=Repair%20request%20for%20X-Ray%20Machine"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="patient monitor repair service" data-cat="repair">
+                        <div class="product-img"><img src="images/patient-monitor.jpg" alt="Patient monitor repair"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Patient Monitor Repair</h3>
+                            <p>Repair and servicing for bedside and multiparameter monitors.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Request Service</a>
+                                <a href="https://wa.me/923159541437?text=Repair%20request%20for%20Patient%20Monitor"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="hospital bed repair service" data-cat="repair">
+                        <div class="product-img"><img src="images/icu-bed.jpg" alt="Hospital bed repair"
+                                loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Hospital Bed Repair</h3>
+                            <p>Repair support for electric, manual and ICU beds.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Request Service</a>
+                                <a href="https://wa.me/923159541437?text=Repair%20request%20for%20Hospital%20Bed"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-name="medical equipment maintenance preventive"
+                        data-cat="repair">
+                        <div class="product-img"><img src="images/repair-service.jpg"
+                                alt="Medical equipment maintenance" loading="lazy" /></div>
+                        <div class="product-body">
+                            <h3>Medical Equipment Maintenance</h3>
+                            <p>Preventive maintenance for hospital and clinical equipment.</p>
+                            <div class="product-actions">
+                                <a href="contact.html" class="btn btn-sm btn-primary">Request Service</a>
+                                <a href="https://wa.me/923159541437?text=Preventive%20maintenance%20request"
+                                    target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="brand brand-footer">
+                    <img src="images/sunshine.png" alt="Sun Shine Medical Service logo" class="brand-logo" />
+                    <span class="brand-text">
+                        <span class="brand-name">Sun Shine</span>
+                        <span class="brand-sub">Medical Service</span>
+                    </span>
+                </a>
+                <p class="footer-about">Your trusted partner in medical &amp; hospital equipment — sales, purchasing,
+                    repair and maintenance.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products &amp; Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="products.html#cat-repair">Equipment Repair</a></li>
+                    <li><a href="products.html#cat-repair">Preventive Maintenance</a></li>
+                    <li><a href="products.html">Medical Equipment Sales</a></li>
+                    <li><a href="products.html#cat-accessories">Medical Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul class="footer-contact">
+                    <li><strong>Owner:</strong> Muhammad Salman</li>
+                    <li><strong>Company:</strong> Sun Shine Medical Service</li>
+                    <li><strong>Phone:</strong> <a href="tel:+923159541437">0315 9541437</a></li>
+                    <li><strong>WhatsApp:</strong> <a href="https://wa.me/923159541437" target="_blank"
+                            rel="noopener">+92 315 9541437</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="year"></span> Sun Shine Medical Service. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<a href="https://wa.me/923159541437"
+   target="_blank"
+   rel="noopener"
+   class="fab-whatsapp"
+   aria-label="WhatsApp">
+
+   <svg viewBox="0 0 32 32" width="35" height="35" fill="white">
+     <path d="M16 .5A15.5 15.5 0 0 0 2.6 23.8L.5 31.5l7.9-2.1A15.5 15.5 0 1 0 16 .5zm0 28.3a12.7 12.7 0 0 1-6.5-1.8l-.5-.3-4.7 1.2 1.2-4.6-.3-.5A12.7 12.7 0 1 1 16 28.8zm7-9.5c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.2-.4.2-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.1-.8l.6-.7c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1.2-2.8c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 3s1.3 3.4 1.5 3.6c.2.3 2.5 3.8 6 5.3 3.5 1.5 3.5 1 4.1.9.6-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z"/>
+   </svg>
+</a>
+<script src="script.js"></script>
+</body>
+
+</html>
