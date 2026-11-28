@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sun Shine Medical Service logo">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a73b8"/>
+      <stop offset="1" stop-color="#3cb87f"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g1)"/>
+  <circle cx="32" cy="32" r="15" fill="none" stroke="#ffffff" stroke-width="3.4"/>
+  <path d="M32 20v24M20 32h24" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+</svg>
